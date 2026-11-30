@@ -1,5 +1,5 @@
 SVTFW 1
-ver 10.2.8
-file esp32mp3ov_10.2.8.bin 1254304 9313eb6e548eac3dd1a965ae30d8122969dab7ce8d4d6a8d73c5f329525bfb7b
-note 10.2.8: макс. Wi-Fi, сеть клиента сохраняется, S/N в карточке
-sig 30460221009dc875260b1b4dd4d0b56baefc8346c6e30fc859981dd883eec3abe83f99553e0221009d8f068c4511a97e62a757c1f1fda69c4b35090f1be32877294a85a8c8dc1c73
+ver 10.2.9
+file esp32mp3ov_10.2.9.bin 1256208 f52a67297292fb43a8fcc9f6cb121f8c9548b0e980df34dac7e2bbbea4138b41
+note 10.2.9: защита от помех из бота (вкл/выкл, N, допуск)
+sig 3045022100bc361e4e63318edfdc6a6edaba9a09faabd955b8eeeba829ae25ef7eaa9840fe0220403ed1275317c3c2b72fd5aa9cc3c3ba0fe6944a2c1a099d6a334bd4f9a2704c
