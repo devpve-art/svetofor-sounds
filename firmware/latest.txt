@@ -1,5 +1,5 @@
 SVTFW 1
-ver 12.2.3-rs
-file svetofor_s3_ota_12.2.3-rs.bin 1878368 c0a6a331c2d713f7a6651566986d3ef81a4e29fa54eb8cc660321b805153c92b
-note Имя датчика меняет только владелец сервера (мини-приложение Telegram); на странице прибора имя только для чтения
-sig 3046022100daeade636dcf219d9e37d0d1a48359b22698aa6eac43b7016997120cea5b3c4e022100bbc7155be1705bc8b1ebca580c947b84f15f125ee95f10332bff6473bc134cbb
+ver 12.2.4-rs
+file svetofor_s3_ota_12.2.4-rs.bin 1883360 7601b83922c3a7f21527433cd4ac0c9ccfeca184880e7b71f9e11eecf7cb8f4a
+note Терминал оплаты на IO48: события Y/y для CRM. Сверху главной страницы: блок «Сеть Wi-Fi» (сеть и пароль)
+sig 3045022035a77adadf89b279d0a258558a2cd2146eeb023e29c77ac26942e4828d189881022100e140dcbeb3a31579ad2cb51f9cea7656cb4d610813676eeb62ac07a93e849609
