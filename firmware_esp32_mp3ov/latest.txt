@@ -1,5 +1,5 @@
 SVTFW 1
-ver 10.2.11
-file esp32mp3ov_10.2.11.bin 1257712 442ab18f1e4af76ae7168ab9b72bcd28e1741ab4a2b7ee92b2442ceec224be0e
-note 10.2.11: без серийного номера присылает блок eFuse для разбо
-sig 30440220251d362eaff29af12a1572e52be079f1b910eb1bda8fb19a77aa219031d4eb1d02204d4f91e819b947409c0e0d828806764ff7eecc8042ffe5250e10abdbc1950109
+ver 10.2.12
+file esp32mp3ov_10.2.12.bin 1261968 95aa629e5470287343928337c1c5ba5d9bcbedea55c7da5480d4a49bafeec978
+note Wi-Fi вверху страницы, с откатом; терминал оплаты GPIO35
+sig 304502206187be129d5dedfc0e5a69ecab7b304d5738e9f864b3b7e7bdd4be3c38a8fd1e022100b09280d455eddc5c99188220fa1edb13bd2d774add6c8f6a250eb759b2118b34
