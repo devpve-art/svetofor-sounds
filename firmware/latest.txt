@@ -1,5 +1,5 @@
 SVTFW 1
-ver 12.2.4-rs
-file svetofor_s3_ota_12.2.4-rs.bin 1883360 7601b83922c3a7f21527433cd4ac0c9ccfeca184880e7b71f9e11eecf7cb8f4a
-note Терминал оплаты на IO48: события Y/y для CRM. Сверху главной страницы: блок «Сеть Wi-Fi» (сеть и пароль)
-sig 3045022035a77adadf89b279d0a258558a2cd2146eeb023e29c77ac26942e4828d189881022100e140dcbeb3a31579ad2cb51f9cea7656cb4d610813676eeb62ac07a93e849609
+ver 12.2.5-rs
+file svetofor_s3_ota_12.2.5-rs.bin 1887344 7455020cdf75f40af23aca8b26f6a81c6b9aa10825e7b14fc9444a6519548859
+note Имя сети Wi-Fi собирается само: бокс—номер—♨️. Бокс — число 1–99, после смены прибор перезагрузится
+sig 3045022100b41c7614846993330b71ed058d3a2f06e25fa5d83003f11e582a6004850b41fd022044dba94820456c124ec476f496862af42558b8052706ae9d1e9bcc54aaee27d7
