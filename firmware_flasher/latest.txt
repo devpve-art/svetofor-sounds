@@ -1,5 +1,5 @@
 SVTFW 1
-ver 1.1.0
-file flasher_1.1.0.bin 1072448 c983fbb81f112cad1fd04256f941b01ee04e76d7255ef6ee2d66a708e9f4eb37
-note сервер бота, датчики ESP8266, обновление по Wi-Fi
-sig 3046022100c136d65c43ce5e7efa01c583dfea5dee3f08983209b7ce869e9775b28ef39718022100de4671b24e994db3f954a09c3d6fd8728fcd62552ccd2d1bf426f7dc66b70724
+ver 1.1.1
+file flasher_1.1.1.bin 1073280 407dee7b6ebc96f4f8cdb1cb8bfabb75d5b47907ce2e522b40c67f26aae4bf5c
+note Ищет приборы по ♨ и SVETOFORBOX; после прошивки - по MAC
+sig 3046022100acd18372a427b1dc6a3fc50ff4c244736ddd5e8c16b70342b2d94b328dde34f1022100ebcade947a0ce9e5fc6d0defd17a3a97e89d419a1acb80fef89debb434bd4889
