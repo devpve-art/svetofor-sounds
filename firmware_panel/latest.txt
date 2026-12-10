@@ -1,4 +1,4 @@
 SVTFW 1
-ver 0.3.2-rs
-file svetofor_panel_ota_0.3.2-rs.bin 1303472 3c1397391dee47c175cacd7228fac6927b7be22d80822b611de9a8ea780dbda0
-note Имя точки Wi-Fi: бокс — номер — 🚦
+ver 0.3.3-rs
+file svetofor_panel_ota_0.3.3-rs.bin 1304144 f3e794e12ac66c6d0cdcf31eef83a0e27dfb6b23738dcbf2b44aa0c043c48596
+note Имя Wi-Fi: несколько боксов ❶~❹
