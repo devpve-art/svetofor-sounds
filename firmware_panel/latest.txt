@@ -1,4 +1,4 @@
 SVTFW 1
-ver 0.3.1-rs
-file svetofor_panel_ota_0.3.1-rs.bin 1298576 ca3d52ccfc78b1f1f2de9f7c65241ff91e74b14f6bfdba59920fa684a197ebd0
-note быстрее кадры датчиков без роутера
+ver 0.3.2-rs
+file svetofor_panel_ota_0.3.2-rs.bin 1303472 3c1397391dee47c175cacd7228fac6927b7be22d80822b611de9a8ea780dbda0
+note Имя точки Wi-Fi: бокс — номер — 🚦
