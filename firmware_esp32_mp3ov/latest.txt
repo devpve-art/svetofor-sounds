@@ -1,5 +1,5 @@
 SVTFW 1
-ver 10.2.21
-file esp32mp3ov_10.2.21.bin 1310416 410c0c878b38a3d328d34aafdd959cc8536fae48867db100d48c212305dd6606
-note каскадная прошивка соседей; Wi-Fi включается после проши
-sig 3046022100fa9e78d376a6ea6a3426f9384a21c6426e20e39bdde5bfd5978c6816615b333b022100ac73a31e3596b25ad4c26b0ebfeab0f41f90c3d9de177f6e1d68668cc1f6fd2f
+ver 10.2.22
+file esp32mp3ov_10.2.22.bin 1257376 b2c600c6f1c6a6310a195da3c88a2e566583d1df3535c9afab67c1d12a9dee4e
+note темная тема страниц; освобождено место во флеше
+sig 3044022023e2233f362823a3eb1f297c153275fdbdbc7606c1026402c39be5e4fee40581022046dd0750fbedc453dadff53ed2f07b0a4e61a27e6e31c182abef83bdf304cdbf
