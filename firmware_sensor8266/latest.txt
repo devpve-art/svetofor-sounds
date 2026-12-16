@@ -1,5 +1,5 @@
 SVTFW 1
-ver 8.20.26
-file sensor8266_8.20.26.bin 466928 3b932d48698f5abcc04924fcb1c8c684ac163c3a85b53182e36d4124b5fc4841
-note каскад: перед заливкой образ проверяется на совпадени
-sig 3045022100cd0762aa0e2fd72e9a287f30f72ecbf0126c6fb8c193fc1c884d188aba2e890b02202de1e1b271082c967dfba41547c6528eae21bb63e2bed2884331910645cb556b
+ver 8.20.27
+file sensor8266_8.20.27.bin 469344 b4f8b8664a3c28f41dbdd9b4114308eb25bf3fc1ed8833ef4b6fc9a5edf4ab51
+note черный ящик каскада в журнале бота; датчик-отправитель
+sig 30450220214271bebc777da91f4168fbe388812caa8cd8de5ca71122a0e5cfa4c5aa9b62022100cbedbe0e8a1311643a5d3d767cb8f27a615000ee0adce8a7ef5880beef26991a
