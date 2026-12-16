@@ -1,5 +1,5 @@
 SVTFW 1
-ver 10.2.23
-file esp32mp3ov_10.2.23.bin 1258192 8c0adc3bdee659de5e203ff96af8839029bad1dcba23b0f0b37a93f98a304d4a
-note каскад: причины отказов видны в боте, датчик без прошив
-sig 3046022100d4d640871fca2113164c2d398c444c5efc401781d412b80aaa388bb35d6a5dc8022100afa461c83b82cca01616b35fb2805d6eb1fe59b3d2beb17e2ffe2e0fd081aa5c
+ver 10.2.24
+file esp32mp3ov_10.2.24.bin 1257728 53206431a3ec19f2985292ca73f8fa06e5a341945fa9844391de81a041f64b70
+note каскад: радио 20 с / сеть 40 с, прошивка датчика в запасном
+sig 304502203a2aa47d24fe8566c5e6ca57955cccac3b2aac8c07dd9b6a424a65e7490cdd9c022100b7d8a5290084bcd911d842fa1d370cccafed1bfbef6a788c240bb482d5e87b9e
