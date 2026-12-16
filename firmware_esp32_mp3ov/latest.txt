@@ -1,5 +1,5 @@
 SVTFW 1
-ver 10.2.22
-file esp32mp3ov_10.2.22.bin 1257376 b2c600c6f1c6a6310a195da3c88a2e566583d1df3535c9afab67c1d12a9dee4e
-note темная тема страниц; освобождено место во флеше
-sig 3044022023e2233f362823a3eb1f297c153275fdbdbc7606c1026402c39be5e4fee40581022046dd0750fbedc453dadff53ed2f07b0a4e61a27e6e31c182abef83bdf304cdbf
+ver 10.2.23
+file esp32mp3ov_10.2.23.bin 1258192 8c0adc3bdee659de5e203ff96af8839029bad1dcba23b0f0b37a93f98a304d4a
+note каскад: причины отказов видны в боте, датчик без прошив
+sig 3046022100d4d640871fca2113164c2d398c444c5efc401781d412b80aaa388bb35d6a5dc8022100afa461c83b82cca01616b35fb2805d6eb1fe59b3d2beb17e2ffe2e0fd081aa5c
