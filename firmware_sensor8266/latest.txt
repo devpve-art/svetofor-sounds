@@ -1,5 +1,5 @@
 SVTFW 1
-ver 8.20.27
-file sensor8266_8.20.27.bin 469344 b4f8b8664a3c28f41dbdd9b4114308eb25bf3fc1ed8833ef4b6fc9a5edf4ab51
-note черный ящик каскада в журнале бота; датчик-отправитель
-sig 30450220214271bebc777da91f4168fbe388812caa8cd8de5ca71122a0e5cfa4c5aa9b62022100cbedbe0e8a1311643a5d3d767cb8f27a615000ee0adce8a7ef5880beef26991a
+ver 8.20.28
+file sensor8266_8.20.28.bin 470432 9969a316690ee23cf9e8625267ddd01635fa4e595122e660850d3e28b8484fa9
+note каскад: 10 мин, к соседу 5 попыток через 1 мин, повтор стра
+sig 3045022100c0f001b18c23457a265cdbcb251d7de1feb0651b53cc9e9c0d8fea249b2cb73002201c52d69b7b7cb761c5354d2959addbbfefcd71fc757b4ab3ec453b3adc3e67ad
