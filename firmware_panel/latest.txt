@@ -1,4 +1,4 @@
 SVTFW 1
-ver 0.3.3-rs
-file svetofor_panel_ota_0.3.3-rs.bin 1304144 f3e794e12ac66c6d0cdcf31eef83a0e27dfb6b23738dcbf2b44aa0c043c48596
-note Имя Wi-Fi: несколько боксов ❶~❹
+ver 0.3.4-rs
+file svetofor_panel_ota_0.3.4-rs.bin 1312352 5688a79730fbae124cb4b1141cbf378acf59d8ad219872a39315904a6d09a848
+note Общее табло: модули стопкой, число свободных мест
