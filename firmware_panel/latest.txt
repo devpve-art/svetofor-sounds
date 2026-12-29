@@ -1,4 +1,4 @@
 SVTFW 1
-ver 0.3.5-rs
-file svetofor_panel_ota_0.3.5-rs.bin 1314288 e03415b9d23b0e65953d8376f8c9a58307c7e1f0b4535c2010ca8a41a8532970
-note Сети пресета 910 и 1234 как у датчиков: подключается само
+ver 0.3.8-rs
+file svetofor_panel_ota_0.3.8-rs.bin 1333728 91acdca64d8f7ac200477e04a9722591ac1cb10f05bf4561325211c855632045
+note Обновление с сервера, 6 МГц, яркость 255, диагностика
