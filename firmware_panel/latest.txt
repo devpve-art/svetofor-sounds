@@ -1,4 +1,4 @@
 SVTFW 1
-ver 0.3.9-rs
-file svetofor_panel_ota_0.3.9-rs.bin 1338048 1758f90e3303011a197494a5467f37f1916f2b5861468643d361f2aea7f88fb3
-note Wi-Fi: сеть и прошивка; полная настройка — в админке
+ver 0.3.11-rs
+file svetofor_panel_ota_0.3.11-rs.bin 1369056 8a3f7c60406f836875560ed3bc18aa76ea7a57393eb718f724dd1dd7bf670610
+note Общее табло: число ↔ по датчикам раз в 30 с; жёлтый (оплата) выключен
