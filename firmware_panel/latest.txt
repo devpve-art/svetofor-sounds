@@ -1,4 +1,4 @@
 SVTFW 1
-ver 0.3.8-rs
-file svetofor_panel_ota_0.3.8-rs.bin 1333728 91acdca64d8f7ac200477e04a9722591ac1cb10f05bf4561325211c855632045
-note Обновление с сервера, 6 МГц, яркость 255, диагностика
+ver 0.3.9-rs
+file svetofor_panel_ota_0.3.9-rs.bin 1338048 1758f90e3303011a197494a5467f37f1916f2b5861468643d361f2aea7f88fb3
+note Wi-Fi: сеть и прошивка; полная настройка — в админке
